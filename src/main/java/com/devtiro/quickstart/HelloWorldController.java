@@ -1,0 +1,16 @@
+package com.devtiro.quickstart;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+
+//
+@RestController
+public class HelloWorldController {
+
+    // Creating an endpoint for the controller
+    @GetMapping(path = "/hello")
+    public String HelloWorld() {
+        return "Hello Peter!";
+    }
+}
